@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedmahmoudmahmoud.github.io/drkamba/sitemap.xml

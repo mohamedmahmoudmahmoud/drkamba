@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mohamedmahmoudmahmoud.github.io/drkamba/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mohamedmahmoudmahmoud.github.io/drkamba/dr-kamba-mohamed-mahmoud.jpg</image:loc>
+      <image:title>دكتور كامبا — د. محمد محمود، متخصص تسويق</image:title>
+      <image:caption>Dr Kamba — Dr Mohamed Mahmoud, Marketing Specialist</image:caption>
+    </image:image>
+  </url>
+</urlset>
