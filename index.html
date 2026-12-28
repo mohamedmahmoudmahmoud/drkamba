@@ -20,6 +20,9 @@
 <meta name="twitter:title" content="دكتور كامبا | د. محمد محمود — متخصص تسويق | Marketing Specialist | Dr Kamba">
 <meta name="twitter:description" content="Marketing Specialist and PhD Researcher in Marketing Management, Mansoura University. Marketing management, digital marketing, brand building and content marketing. Free courses, AI tools and first income for Egyptian youth.">
 <meta name="twitter:image" content="dr-kamba-mohamed-mahmoud.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,46 +95,149 @@
 }
 </script>
 <style>
+  :root{
+    --bg:#0b101d; --bg2:#111827; --card:#161f33; --card2:#1b2742;
+    --line:#273453; --text:#f5f1e6; --muted:#b9c0d4; --soft:#e9e4d4;
+    --gold:#c9a227; --gold2:#e8cf7a; --radius:18px;
+  }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#0f1420;color:#f5f1e6;line-height:1.9}
-  .wrap{max-width:920px;margin:0 auto;padding:32px 20px 64px}
-  header{text-align:center;padding:40px 0 8px}
-  header img{width:210px;height:210px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid #c9a227;box-shadow:0 10px 40px rgba(0,0,0,.5)}
-  h1{font-size:2.4rem;margin-top:18px;color:#fff}
-  h1 .gold{color:#c9a227}
-  .subtitle{font-size:1.15rem;color:#d8d2c0;margin-top:6px}
-  .slogan{display:inline-block;margin-top:16px;background:#c9a227;color:#14100a;font-weight:700;padding:8px 22px;border-radius:999px;font-size:1.05rem}
-  .badge{display:inline-block;margin-top:10px;border:1px solid #c9a227;color:#e8cf7a;padding:4px 16px;border-radius:999px;font-size:.95rem}
-  section{background:#171e2e;border:1px solid #26304a;border-radius:16px;padding:26px 28px;margin-top:26px}
-  h2{color:#e8cf7a;font-size:1.45rem;margin-bottom:12px}
-  p{color:#e9e4d4}
-  ul{list-style:none}
-  li{padding:10px 0;border-bottom:1px solid #26304a;color:#e9e4d4}
-  li:last-child{border-bottom:none}
-  li b{color:#fff}
-  .year{color:#c9a227;font-weight:700}
-  .tags{display:flex;flex-wrap:wrap;gap:10px}
-  .tags span{background:#1f2942;border:1px solid #33415f;color:#e9e4d4;padding:5px 15px;border-radius:999px;font-size:.95rem}
-  .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-  .links a{display:block;background:#1f2942;border:1px solid #33415f;border-radius:12px;padding:14px 18px;color:#fff;text-decoration:none;font-weight:600}
-  .links a small{display:block;color:#b9c0d4;font-weight:400;direction:ltr;text-align:right}
-  .links a:hover{border-color:#c9a227}
-  .faq h3{color:#fff;font-size:1.1rem;margin:16px 0 4px}
-  .faq h3:first-of-type{margin-top:4px}
+  html{scroll-behavior:smooth}
+  body{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.9}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px 72px}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;text-align:center;padding:64px 20px 44px;overflow:hidden;
+    background:
+      radial-gradient(720px 380px at 50% -80px, rgba(201,162,39,.28), transparent 65%),
+      radial-gradient(560px 320px at 88% 30%, rgba(43,74,140,.35), transparent 65%),
+      linear-gradient(180deg,#131c30 0%, var(--bg) 100%);
+    border-bottom:1px solid var(--line)}
+  .hero .photo-ring{display:inline-block;padding:6px;border-radius:50%;
+    background:conic-gradient(from 210deg, var(--gold), #f3e2a0, var(--gold), #8a6d14, var(--gold));
+    box-shadow:0 18px 50px rgba(0,0,0,.55)}
+  .hero img{width:208px;height:208px;object-fit:cover;object-position:top center;border-radius:50%;display:block;border:4px solid #0b101d}
+  .hero h1{font-size:2.7rem;font-weight:900;color:#fff;margin-top:22px;line-height:1.35}
+  .hero h1 .gold{color:var(--gold2)}
+  .hero .specialty{font-size:1.55rem;font-weight:800;color:var(--gold2);margin-top:6px}
+  .hero .sub{font-size:1.08rem;color:var(--muted);margin-top:4px}
+  .hero .sub b{color:var(--soft)}
+  .badges{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .slogan{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171106;font-weight:800;
+    padding:9px 26px;border-radius:999px;font-size:1.08rem;box-shadow:0 8px 24px rgba(201,162,39,.35)}
+  .badge{border:1px solid var(--gold);color:var(--gold2);padding:8px 22px;border-radius:999px;font-weight:700;background:rgba(201,162,39,.08)}
+
+  /* ---------- Account buttons ---------- */
+  .accounts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:1040px;margin:28px auto 0;padding:0 20px}
+  .accounts a{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:13px 16px;text-decoration:none;font-weight:700;color:#fff;transition:border-color .15s,transform .15s}
+  .accounts a:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .accounts svg{width:22px;height:22px;flex:0 0 auto;fill:var(--gold2)}
+  .accounts span{min-width:0}
+  .accounts small{display:block;color:var(--muted);font-weight:400;font-size:.78rem;direction:ltr;text-align:right;line-height:1.5;word-break:break-all}
+
+  /* ---------- Sections ---------- */
+  section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 32px;margin-top:26px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  section.plain{background:transparent;border:none;box-shadow:none;padding:6px 2px 0}
+  h2{color:#fff;font-size:1.55rem;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+  h2::before{content:"";width:6px;height:1.35em;border-radius:3px;background:linear-gradient(180deg,var(--gold2),var(--gold));flex:0 0 auto}
+  p{color:var(--soft);font-size:1.05rem}
+  p b{color:#fff}
   .en{direction:ltr;text-align:left}
-  footer{text-align:center;color:#8b93a8;margin-top:36px;font-size:.92rem}
-  @media(max-width:560px){h1{font-size:1.8rem}header img{width:160px;height:160px}}
+  .en h2{flex-direction:row-reverse;justify-content:flex-end}
+
+  /* ---------- Specialty cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+  .card{background:linear-gradient(160deg,var(--card2),#141d31);border:1px solid var(--line);
+    border-radius:16px;padding:22px;transition:border-color .15s,transform .15s}
+  .card:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .card .icon{width:48px;height:48px;border-radius:14px;background:rgba(201,162,39,.14);
+    border:1px solid rgba(201,162,39,.45);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .card .icon svg{width:26px;height:26px;fill:none;stroke:var(--gold2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.99rem}
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative;margin-top:8px;padding-inline-start:26px}
+  .timeline::before{content:"";position:absolute;inset-inline-start:7px;top:8px;bottom:8px;width:2px;
+    background:linear-gradient(180deg,var(--gold),rgba(201,162,39,.12))}
+  .t-item{position:relative;padding:12px 0}
+  .t-item::before{content:"";position:absolute;inset-inline-start:-26px;top:22px;width:16px;height:16px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--gold)}
+  .t-item .year{color:var(--gold2);font-weight:800;font-size:.98rem}
+  .t-item .what{color:var(--soft);font-size:1.06rem}
+  .t-item .what b{color:#fff}
+
+  /* ---------- Tags ---------- */
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tags span{background:var(--card2);border:1px solid #33415f;color:var(--soft);
+    padding:6px 17px;border-radius:999px;font-size:.96rem;font-weight:600}
+  .tags span.hot{border-color:var(--gold);color:var(--gold2);background:rgba(201,162,39,.1)}
+
+  /* ---------- FAQ ---------- */
+  .faq details{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+  .faq summary{cursor:pointer;color:#fff;font-weight:800;font-size:1.08rem;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:left;color:var(--gold2);font-weight:900}
+  .faq details[open] summary::after{content:"−"}
+  .faq details p{margin-top:8px;color:var(--soft)}
+  .faq details.en summary::after{float:right}
+
+  footer{text-align:center;color:var(--muted);margin-top:44px;font-size:.98rem}
+  footer .foot-slogan{color:var(--gold2);font-weight:800;font-size:1.15rem;margin-bottom:6px}
+
+  @media(max-width:560px){
+    .hero{padding:44px 16px 34px}
+    .hero img{width:158px;height:158px}
+    .hero h1{font-size:1.95rem}
+    .hero .specialty{font-size:1.28rem}
+    section{padding:24px 20px}
+    .accounts{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  }
 </style>
 </head>
 <body>
+
+<header class="hero">
+  <span class="photo-ring"><img src="dr-kamba-mohamed-mahmoud.jpg" alt="دكتور كامبا — د. محمد محمود، متخصص تسويق وباحث دكتوراه إدارة التسويق"></span>
+  <h1>دكتور كامبا <span class="gold">|</span> د. محمد محمود</h1>
+  <p class="specialty">متخصص تسويق</p>
+  <p class="sub">باحث دكتوراه في <b>إدارة التسويق</b> — جامعة المنصورة | Marketing Specialist | القاهرة، مصر</p>
+  <div class="badges">
+    <span class="slogan">أنا دكتور كامبا وهعرفك سكة أبو بلاش</span>
+    <span class="badge">سفير الفرص المجانية</span>
+  </div>
+</header>
+
+<nav class="accounts" aria-label="الحسابات الرسمية">
+  <a href="https://www.facebook.com/DrKamba">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span>فيسبوك<small>facebook.com/DrKamba</small></span>
+  </a>
+  <a href="https://www.youtube.com/@DrKamba">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg>
+    <span>يوتيوب<small>youtube.com/@DrKamba</small></span>
+  </a>
+  <a href="https://www.tiktok.com/@drmohamedewida">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg>
+    <span>تيك توك<small>@drmohamedewida</small></span>
+  </a>
+  <a href="https://www.instagram.com/drkambaofficial">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+    <span>إنستجرام<small>@drkambaofficial</small></span>
+  </a>
+  <a href="https://x.com/DrKambaOfficial">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg>
+    <span>X (تويتر)<small>@DrKambaOfficial</small></span>
+  </a>
+  <a href="https://www.linkedin.com/in/drmohamed-mahmoud/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+    <span>لينكدإن<small>drmohamed-mahmoud</small></span>
+  </a>
+</nav>
+
 <div class="wrap">
-  <header>
-    <img src="dr-kamba-mohamed-mahmoud.jpg" alt="دكتور كامبا — د. محمد محمود، متخصص تسويق وباحث دكتوراه إدارة التسويق">
-    <h1>دكتور كامبا <span class="gold">|</span> د. محمد محمود</h1>
-    <p class="subtitle"><b>متخصص تسويق</b> | باحث دكتوراه في إدارة التسويق — جامعة المنصورة | Marketing Specialist | القاهرة، مصر</p>
-    <div><span class="slogan">أنا دكتور كامبا وهعرفك سكة أبو بلاش</span></div>
-    <div><span class="badge">سفير الفرص المجانية</span></div>
-  </header>
 
   <section>
     <h2>أنا مين؟</h2>
@@ -141,60 +247,96 @@
   <section>
     <h2>تخصصي: التسويق</h2>
     <p>التسويق هو تخصصي الأساسي، في الدراسة والشغل: باحث دكتوراه في <b>إدارة التسويق</b> بجامعة المنصورة، ومعايا <b>MBA</b>، واشتغلت مصمم تسويق وصانع محتوى فريلانس من 2019 لحد 2025. خبرتي العملية والبحثية في:</p>
-    <ul>
-      <li><b>إدارة التسويق:</b> استراتيجيات التسويق وإدارة البراندات وفهم السوق والعميل.</li>
-      <li><b>التسويق الرقمي:</b> الحملات الرقمية والإعلانات ومنصات التواصل وتحليل الأداء.</li>
-      <li><b>بناء البراند:</b> بناء الهوية والبراند الشخصي والمؤسسي وحضور قوي على الإنترنت.</li>
-      <li><b>تسويق المحتوى:</b> محتوى تسويقي يبني ثقة ويجيب انتشار ومبيعات.</li>
-      <li><b>السوشيال ميديا:</b> إدارة وتسويق الحسابات على فيسبوك وتيك توك ويوتيوب وإنستجرام وX ولينكدإن.</li>
-    </ul>
+    <div class="cards">
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+        <h3>إدارة التسويق</h3>
+        <p>استراتيجيات التسويق وإدارة البراندات وفهم السوق والعميل.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div>
+        <h3>التسويق الرقمي</h3>
+        <p>الحملات الرقمية والإعلانات ومنصات التواصل وتحليل الأداء.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.3L20 9l-4 3.9.9 5.6L12 15.8 7.1 18.5 8 12.9 4 9l5.5-.7z"/></svg></div>
+        <h3>بناء البراند</h3>
+        <p>بناء الهوية والبراند الشخصي والمؤسسي وحضور قوي على الإنترنت.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg></div>
+        <h3>تسويق المحتوى</h3>
+        <p>محتوى تسويقي يبني ثقة ويجيب انتشار ومبيعات.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.7 10.7l6.6-3.4M8.7 13.3l6.6 3.4"/></svg></div>
+        <h3>السوشيال ميديا</h3>
+        <p>إدارة وتسويق الحسابات على فيسبوك وتيك توك ويوتيوب وإنستجرام وX ولينكدإن.</p>
+      </article>
+    </div>
   </section>
 
   <section>
     <h2>درست إيه؟ الشهادات</h2>
-    <ul>
-      <li><span class="year">2024 — الآن:</span> <b>باحث دكتوراه في إدارة التسويق</b>، جامعة المنصورة (مسجل في مايو 2024).</li>
-      <li><span class="year">2021 — 2023:</span> <b>ماجستير إدارة أعمال مهني بامتياز (معادل)</b>، جامعة حلوان.</li>
-      <li><span class="year">2017 — 2020:</span> <b>MBA</b>.</li>
-      <li><span class="year">2019 — 2020:</span> <b>دبلومة تصميم جرافيك</b>، معهد تكنولوجيا المعلومات ITI.</li>
-      <li><span class="year">2013 — 2017:</span> <b>بكالوريوس نظم معلومات</b>.</li>
-      <li><span class="year">2025 — 2028:</span> <b>Google/Gemini Certified Educator</b> (ديسمبر 2025 — ديسمبر 2028).</li>
-    </ul>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="year">2024 — الآن</div>
+        <div class="what"><b>باحث دكتوراه في إدارة التسويق</b>، جامعة المنصورة (مسجل في مايو 2024).</div>
+      </div>
+      <div class="t-item">
+        <div class="year">2021 — 2023</div>
+        <div class="what"><b>ماجستير إدارة أعمال مهني بامتياز (معادل)</b>، جامعة حلوان.</div>
+      </div>
+      <div class="t-item">
+        <div class="year">2017 — 2020</div>
+        <div class="what"><b>MBA</b></div>
+      </div>
+      <div class="t-item">
+        <div class="year">2019 — 2020</div>
+        <div class="what"><b>دبلومة تصميم جرافيك</b>، معهد تكنولوجيا المعلومات ITI.</div>
+      </div>
+      <div class="t-item">
+        <div class="year">2013 — 2017</div>
+        <div class="what"><b>بكالوريوس نظم معلومات</b></div>
+      </div>
+      <div class="t-item">
+        <div class="year">2025 — 2028</div>
+        <div class="what"><b>Google/Gemini Certified Educator</b> (ديسمبر 2025 — ديسمبر 2028).</div>
+      </div>
+    </div>
   </section>
 
   <section>
     <h2>بعرف أعمل إيه — التسويق أولًا</h2>
     <div class="tags">
-      <span>التسويق</span><span>إدارة التسويق</span><span>التسويق الرقمي</span><span>بناء البراند</span><span>تسويق المحتوى</span><span>السوشيال ميديا</span><span>الذكاء الاصطناعي</span>
+      <span class="hot">التسويق</span><span class="hot">إدارة التسويق</span><span class="hot">التسويق الرقمي</span><span class="hot">بناء البراند</span><span class="hot">تسويق المحتوى</span><span class="hot">السوشيال ميديا</span><span>الذكاء الاصطناعي</span>
       <span>صناعة المحتوى</span><span>الكورسات المجانية</span><span>تصميم الجرافيك</span>
       <span>مونتاج الفيديو</span><span>تصوير المنتجات</span><span>فرص عمل الشباب</span><span>أول دخل</span>
     </div>
   </section>
 
-  <section>
-    <h2>الحسابات الرسمية</h2>
-    <div class="links">
-      <a href="https://www.facebook.com/DrKamba">فيسبوك — دكتور كامبا<small>facebook.com/DrKamba</small></a>
-      <a href="https://www.youtube.com/@DrKamba">يوتيوب — Dr Kamba<small>youtube.com/@DrKamba</small></a>
-      <a href="https://www.tiktok.com/@drmohamedewida">تيك توك<small>tiktok.com/@drmohamedewida</small></a>
-      <a href="https://www.instagram.com/drkambaofficial">إنستجرام<small>instagram.com/drkambaofficial</small></a>
-      <a href="https://x.com/DrKambaOfficial">X (تويتر)<small>x.com/DrKambaOfficial</small></a>
-      <a href="https://www.linkedin.com/in/drmohamed-mahmoud/">لينكدإن — Dr Mohamed Mahmoud<small>linkedin.com/in/drmohamed-mahmoud</small></a>
-    </div>
-  </section>
-
   <section class="faq">
     <h2>أسئلة شائعة</h2>
-    <h3>ما تخصص دكتور كامبا؟</h3>
-    <p>تخصص دكتور كامبا الأساسي هو <b>التسويق</b>: متخصص تسويق وباحث دكتوراه في إدارة التسويق بجامعة المنصورة، ومعاه MBA. خبرته في إدارة التسويق والتسويق الرقمي وبناء البراند وتسويق المحتوى والسوشيال ميديا.</p>
-    <h3>مين هو دكتور كامبا؟</h3>
-    <p>دكتور كامبا هو د. محمد محمود، متخصص تسويق وباحث دكتوراه في إدارة التسويق بجامعة المنصورة وصانع محتوى مصري من القاهرة، بيساعد شباب مصر يلاقوا كورسات مجانية وأدوات ذكاء اصطناعي وفرص عمل وطرق يعملوا بيها أول دخل، وشعاره «أنا دكتور كامبا وهعرفك سكة أبو بلاش»، ولقبه سفير الفرص المجانية.</p>
-    <h3>ما شهادات د. محمد محمود؟</h3>
-    <p>باحث دكتوراه في إدارة التسويق بجامعة المنصورة منذ مايو 2024، ماجستير إدارة أعمال مهني بامتياز (معادل) من جامعة حلوان 2021-2023، MBA 2017-2020، دبلومة تصميم جرافيك من ITI 2019-2020، بكالوريوس نظم معلومات 2013-2017، وشهادة Google/Gemini Certified Educator من ديسمبر 2025 إلى ديسمبر 2028.</p>
-    <h3 class="en">Who is Dr Kamba?</h3>
-    <p class="en">Dr Kamba is Dr Mohamed Mahmoud, an Egyptian <b>marketing specialist</b> and PhD researcher in Marketing Management at Mansoura University, based in Cairo. His specialty is marketing: marketing management, digital marketing, brand building, content marketing and social media. He provides Egyptian youth with free courses, AI tools, job opportunities and ways to earn a first income, under the slogan “I am Dr Kamba, and I will show you the free way”.</p>
-    <h3 class="en">What are Dr Mohamed Mahmoud's qualifications?</h3>
-    <p class="en">PhD researcher in Marketing Management at Mansoura University since May 2024; professional Master's in Business Administration with excellence (equivalated), Helwan University 2021–2023; MBA 2017–2020; Graphic Design diploma, ITI 2019–2020; Bachelor's in Information Systems 2013–2017; Google/Gemini Certified Educator, December 2025 to December 2028.</p>
+    <details open>
+      <summary>ما تخصص دكتور كامبا؟</summary>
+      <p>تخصص دكتور كامبا الأساسي هو <b>التسويق</b>: متخصص تسويق وباحث دكتوراه في إدارة التسويق بجامعة المنصورة، ومعاه MBA. خبرته في إدارة التسويق والتسويق الرقمي وبناء البراند وتسويق المحتوى والسوشيال ميديا.</p>
+    </details>
+    <details>
+      <summary>مين هو دكتور كامبا؟</summary>
+      <p>دكتور كامبا هو د. محمد محمود، متخصص تسويق وباحث دكتوراه في إدارة التسويق بجامعة المنصورة وصانع محتوى مصري من القاهرة، بيساعد شباب مصر يلاقوا كورسات مجانية وأدوات ذكاء اصطناعي وفرص عمل وطرق يعملوا بيها أول دخل، وشعاره «أنا دكتور كامبا وهعرفك سكة أبو بلاش»، ولقبه سفير الفرص المجانية.</p>
+    </details>
+    <details>
+      <summary>ما شهادات د. محمد محمود؟</summary>
+      <p>باحث دكتوراه في إدارة التسويق بجامعة المنصورة منذ مايو 2024، ماجستير إدارة أعمال مهني بامتياز (معادل) من جامعة حلوان 2021-2023، MBA 2017-2020، دبلومة تصميم جرافيك من ITI 2019-2020، بكالوريوس نظم معلومات 2013-2017، وشهادة Google/Gemini Certified Educator من ديسمبر 2025 إلى ديسمبر 2028.</p>
+    </details>
+    <details class="en">
+      <summary>Who is Dr Kamba?</summary>
+      <p>Dr Kamba is Dr Mohamed Mahmoud, an Egyptian <b>marketing specialist</b> and PhD researcher in Marketing Management at Mansoura University, based in Cairo. His specialty is marketing: marketing management, digital marketing, brand building, content marketing and social media. He provides Egyptian youth with free courses, AI tools, job opportunities and ways to earn a first income, under the slogan “I am Dr Kamba, and I will show you the free way”.</p>
+    </details>
+    <details class="en">
+      <summary>What are Dr Mohamed Mahmoud's qualifications?</summary>
+      <p>PhD researcher in Marketing Management at Mansoura University since May 2024; professional Master's in Business Administration with excellence (equivalated), Helwan University 2021–2023; MBA 2017–2020; Graphic Design diploma, ITI 2019–2020; Bachelor's in Information Systems 2013–2017; Google/Gemini Certified Educator, December 2025 to December 2028.</p>
+    </details>
   </section>
 
   <section class="en">
@@ -202,7 +344,10 @@
     <p><b>Marketing Specialist</b> first and foremost: Dr Mohamed Mahmoud, known as <b>Dr Kamba</b>, is an Egyptian marketing specialist — marketing management, digital marketing, brand building, content marketing and social media — and a PhD researcher in Marketing Management at Mansoura University, based in Cairo, Egypt. He founded the Dr Kamba brand for Egyptian youth, offering free accredited courses, free AI tools, job opportunities and practical ways to earn a first income. He worked as a freelance content creator and marketing designer from 2019 to 2025, combining academic marketing research with content creation, graphic design, video editing and product photography.</p>
   </section>
 
-  <footer>دكتور كامبا | Dr. Kamba — د. محمد محمود — متخصص تسويق | Marketing Specialist — القاهرة، مصر</footer>
+  <footer>
+    <div class="foot-slogan">أنا دكتور كامبا وهعرفك سكة أبو بلاش</div>
+    <div>دكتور كامبا | Dr. Kamba — د. محمد محمود — متخصص تسويق | Marketing Specialist — سفير الفرص المجانية — القاهرة، مصر</div>
+  </footer>
 </div>
 </body>
 </html>
