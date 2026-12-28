@@ -184,6 +184,12 @@
         "تصوير المنتجات",
         "فرص العمل للشباب"
       ],
+      "makesOffer": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "استشارات تسويق", "serviceType": "Marketing consulting"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "بناء براند شخصي", "serviceType": "Personal brand building"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تسويق محتوى وسوشيال ميديا", "serviceType": "Content marketing and social media marketing"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تدريب ومحاضرات تسويق", "serviceType": "Marketing training and lectures"}}
+      ],
       "sameAs": [
         "https://www.facebook.com/DrKamba",
         "https://x.com/DrKambaOfficial",
@@ -337,6 +343,19 @@
   .faq details p{margin-top:8px;color:var(--soft)}
   .faq details.en summary::after{float:right}
 
+
+  /* ---------- Services / latest / contact ---------- */
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+  .cta{display:inline-block;font-weight:800;font-size:1.02rem;border-radius:999px;padding:11px 28px;text-decoration:none;transition:transform .15s,border-color .15s}
+  .cta:active{transform:scale(.97)}
+  .cta.primary{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff}
+  .cta.ghost{border:1px solid var(--gold);color:var(--gold2);background:rgba(201,162,39,.08)}
+  .cta:hover{transform:translateY(-2px)}
+  a.card{display:block;text-decoration:none}
+  .card .go{color:var(--gold2);font-weight:800;margin-top:10px;font-size:.95rem}
+  .contact{text-align:center}
+  .contact h2{justify-content:center}
+  .contact p{max-width:640px;margin:0 auto}
   footer{text-align:center;color:var(--muted);margin-top:44px;font-size:.98rem}
   footer .foot-slogan{color:var(--gold2);font-weight:800;font-size:1.15rem;margin-bottom:6px}
 
@@ -402,6 +421,10 @@
   <div class="badges">
     <span class="slogan">أنا دكتور كامبا وهعرفك سكة أبو بلاش</span>
     <span class="badge">سفير الفرص المجانية</span>
+  </div>
+  <div class="cta-row">
+    <a class="cta primary" href="https://whatsapp.com/channel/0029Vb9rqbj1t90dOB0qxB3x" rel="noopener">تواصل واتساب</a>
+    <a class="cta ghost" href="https://www.linkedin.com/in/drmohamed-mahmoud/" rel="me noopener">تواصل لينكدإن</a>
   </div>
 </header>
 
@@ -488,6 +511,32 @@
     </div>
   </section>
 
+
+  <section class="reveal" id="services">
+    <h2>خدماتي في التسويق</h2>
+    <p>لو عندك مشروع أو براند شخصي وعاوز تسويق يجيب نتيجة، دي الخدمات اللي أقدر أساعدك بيها:</p>
+    <div class="cards">
+      <article class="card"><h3>استشارات تسويق</h3><p>نراجع وضعك الحالي ونبني خطة تسويق عملية تناسب سوقك وميزانيتك.</p></article>
+      <article class="card"><h3>بناء براند شخصي</h3><p>هوية ورسالة وحضور قوي على الإنترنت يخلي الناس تفتكرك وتثق فيك.</p></article>
+      <article class="card"><h3>تسويق محتوى وسوشيال ميديا</h3><p>محتوى وحسابات سوشيال ميديا تبني جمهور وتحوّل المتابع لعميل.</p></article>
+      <article class="card"><h3>تدريب ومحاضرات تسويق</h3><p>محاضرات وورش عملية في التسويق الرقمي وبناء البراند وتسويق المحتوى.</p></article>
+    </div>
+    <div class="cta-row">
+      <a class="cta primary" href="https://whatsapp.com/channel/0029Vb9rqbj1t90dOB0qxB3x" rel="noopener">كلمني واتساب</a>
+      <a class="cta ghost" href="https://www.linkedin.com/in/drmohamed-mahmoud/" rel="me noopener">كلمني لينكدإن</a>
+    </div>
+  </section>
+
+  <section class="reveal" id="latest">
+    <h2>أحدث المحتوى</h2>
+    <div class="cards">
+      <a class="card" href="https://www.linkedin.com/pulse/مين-هو-دكتور-كامبا-د-محمد-محمود-متخصص-التسويق-وباحث-دكتوراه-mahmoud-pwkye/" rel="noopener"><h3>مقال: مين هو دكتور كامبا؟</h3><p>تعريف كامل بدكتور كامبا وتخصصه في التسويق وشهاداته على لينكدإن.</p><div class="go">اقرأ المقال ←</div></a>
+      <a class="card" href="https://youtube.com/shorts/5l3raazDbF4" rel="noopener"><h3>فيديو: خطر بطارية الليثيوم</h3><p>تحذير مهم عن حرائق بطاريات الليثيوم وإزاي تحمي نفسك، على يوتيوب.</p><div class="go">شوف الفيديو ←</div></a>
+      <a class="card" href="https://www.youtube.com/@DrKamba" rel="me noopener"><h3>قناة يوتيوب</h3><p>كورسات مجانية وأدوات ذكاء اصطناعي وقصص تسويق وتكنولوجيا.</p><div class="go">زور القناة ←</div></a>
+      <a class="card" href="https://www.facebook.com/DrKamba" rel="me noopener"><h3>صفحة فيسبوك</h3><p>فرص مجانية ووظائف وأدوات ذكاء اصطناعي لشباب مصر كل يوم.</p><div class="go">زور الصفحة ←</div></a>
+    </div>
+  </section>
+
   <section class="reveal">
     <h2>درست إيه؟ الشهادات</h2>
     <div class="timeline">
@@ -554,6 +603,15 @@
   <section class="en reveal" lang="en" dir="ltr">
     <h2>About Dr Kamba (English)</h2>
     <p><b>Marketing Specialist</b> first and foremost: Dr Mohamed Mahmoud, known as <b>Dr Kamba</b>, is an Egyptian marketing specialist — marketing management, digital marketing, brand building, content marketing and social media — and a PhD researcher in Marketing Management at Mansoura University, based in Cairo, Egypt. He founded the Dr Kamba brand for Egyptian youth, offering free accredited courses, free AI tools, job opportunities and practical ways to earn a first income. He worked as a freelance content creator and marketing designer from 2019 to 2025, combining academic marketing research with content creation, graphic design, video editing and product photography.</p>
+  </section>
+
+  <section class="contact reveal" id="contact">
+    <h2>تواصل معايا</h2>
+    <p>عاوز استشارة تسويق أو تبني براندك أو تتعلم تسويق محتوى؟ كلمني على واتساب أو لينكدإن وأنا أرد عليك.</p>
+    <div class="cta-row">
+      <a class="cta primary" href="https://whatsapp.com/channel/0029Vb9rqbj1t90dOB0qxB3x" rel="noopener">قناة واتساب</a>
+      <a class="cta ghost" href="https://www.linkedin.com/in/drmohamed-mahmoud/" rel="me noopener">لينكدإن</a>
+    </div>
   </section>
 
   <footer>
