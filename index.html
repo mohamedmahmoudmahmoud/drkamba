@@ -360,13 +360,32 @@
   footer .foot-slogan{color:var(--gold2);font-weight:800;font-size:1.15rem;margin-bottom:6px}
 
 
-  .post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
-  .post{position:relative;overflow:hidden;border-radius:18px;padding:22px;min-height:190px;text-decoration:none;color:#fff;border:1px solid var(--line);background:linear-gradient(150deg,#243354,#121a2d);transition:.2s}
+  /* Native-like post previews */
+  .post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px;align-items:start}
+  .post{display:block;overflow:hidden;border-radius:16px;text-decoration:none;color:#e8ecf4;border:1px solid var(--line);background:#161e30;box-shadow:0 10px 28px rgba(0,0,0,.35);transition:.2s}
   .post:hover{transform:translateY(-4px);border-color:var(--gold)}
-  .post .plat{display:inline-block;background:var(--gold);color:#171106;font-weight:900;border-radius:999px;padding:2px 14px;font-size:.85rem}
-  .post .date{float:left;color:var(--muted);font-size:.85rem}
-  .post h3{margin:14px 0 6px;font-size:1.25rem;line-height:1.6}
-  .post p{color:var(--muted);font-size:.95rem}
+  .post .p-head{display:flex;align-items:center;gap:10px;padding:12px 14px 8px}
+  .post .p-ava{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none}
+  .post .p-who{flex:1;min-width:0;line-height:1.35}
+  .post .p-name{font-weight:900;font-size:.98rem;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .post .p-sub{color:var(--muted);font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .post .p-ico{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;flex:none}
+  .post .p-ico svg{width:16px;height:16px;fill:#fff}
+  .post .p-text{padding:2px 14px 10px;font-size:.94rem;line-height:1.75;color:#dbe2ef}
+  .post .p-text b{color:#fff}
+  .post .p-media{position:relative;background:#0b101d}
+  .post .p-media img{display:block;width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:top}
+  .post .p-media.tall img{aspect-ratio:4/4.4}
+  .post .p-play{position:absolute;inset:0;display:grid;place-items:center}
+  .post .p-play span{width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff;display:grid;place-items:center}
+  .post .p-play svg{width:22px;height:22px;fill:#fff;margin-inline-start:3px}
+  .post .p-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(0,0,0,.65);color:#fff;font-size:.75rem;font-weight:800;border-radius:999px;padding:3px 12px}
+  .post .p-foot{display:flex;align-items:center;gap:10px;white-space:nowrap;padding:10px 14px;border-top:1px solid #232f49;color:var(--muted);font-size:.78rem;font-weight:700}
+  .post .p-foot svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:-3px;margin-inline-end:5px}
+  .post .p-foot .go{margin-inline-start:auto;white-space:nowrap;color:var(--gold2);font-weight:900}
+  .plat-fb{background:#1877f2}.plat-ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+  .plat-tt{background:#000;border:1px solid #333}.plat-yt{background:#ff0000}
+  .plat-li{background:#0a66c2}.plat-x{background:#000;border:1px solid #333}
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
   .filters button{font-family:inherit;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:6px 18px;font-weight:800}
   .filters button.on{background:var(--gold);color:#171106}
@@ -542,15 +561,62 @@
     <h2>أحدث البوستات على كل السوشيال ميديا</h2>
     <p>آخر اللي نزل من <b>دكتور كامبا</b> — متخصص تسويق بيوصّل شباب مصر لفرص مجانية وذكاء اصطناعي وأول دخل. دوس على أي بوست يفتح على منصته.</p>
     <div class="filters" role="group" aria-label="فلترة حسب المنصة"><button class="on" data-f="all">الكل</button><button data-f="فيسبوك">فيسبوك</button><button data-f="إنستجرام">إنستجرام</button><button data-f="تيك توك">تيك توك</button><button data-f="يوتيوب">يوتيوب</button><button data-f="لينكدإن">لينكدإن</button><button data-f="X">X</button></div>
-    <div class="post-grid"><a class="post" data-plat="فيسبوك" href="https://www.facebook.com/61596803073669/posts/122118510513560102/" rel="noopener"><span class="plat">فيسبوك</span><span class="date">29 ديسمبر</span><h3>الأزهر وGoogle AI Plus مجانًا</h3><p>جامعة الأزهر بتقرب من الشباب بأداة ذكاء اصطناعي مجانية سنة كاملة.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="لينكدإن" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543778760936955904/" rel="noopener"><span class="plat">لينكدإن</span><span class="date">29 ديسمبر</span><h3>الأزهر وGoogle AI Plus — من زاوية التسويق</h3><p>مؤسسة رسمية بتكسب ثقة الشباب بلغتهم وأدواتهم.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/p/Dhib8F5jp8M/" rel="noopener"><span class="plat">إنستجرام</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials مجانًا</h3><p>كاروسيل 7 شرايح عن أساسيات الذكاء الاصطناعي بشهادة.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/photo/7724754257387228468" rel="noopener"><span class="plat">تيك توك</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials</h3><p>نفس الفرصة في كاروسيل سريع على تيك توك.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="X" href="https://x.com/DrKambaOfficial/status/2137938971212537932" rel="noopener"><span class="plat">X</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials على X</h3><p>فرصة مجانية جديدة لشباب مصر في الذكاء الاصطناعي.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="يوتيوب" href="https://www.youtube.com/shorts/mys15xYoS74" rel="noopener"><span class="plat">يوتيوب</span><span class="date">29 ديسمبر</span><h3>xQc و128 وكيل ذكاء اصطناعي</h3><p>فيديو تعليق على مكتب افتراضي بيديره وكلاء ذكاء اصطناعي.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="فيسبوك" href="https://www.facebook.com/reel/1500208098197383" rel="noopener"><span class="plat">فيسبوك</span><span class="date">28 ديسمبر</span><h3>سفراء الذكاء الاصطناعي NTI</h3><p>برنامج الاستخدام الآمن والمسؤول، التسجيل لحد 9 يناير.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/video/7724104184684989714" rel="noopener"><span class="plat">تيك توك</span><span class="date">28 ديسمبر</span><h3>خطر بطارية الليثيوم</h3><p>بطارية واحدة وطفاية فوم والنار مش راضية تقف.</p><div class="go">شوف البوست ←</div></a>
-<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/reel/DhfWInBhoOU/" rel="noopener"><span class="plat">إنستجرام</span><span class="date">28 ديسمبر</span><h3>سفراء الذكاء الاصطناعي</h3><p>ريل إنستجرام عن برنامج NTI للشباب.</p><div class="go">شوف البوست ←</div></a></div>
+<div class="post-grid">
+<a class="post" data-plat="فيسبوك" href="https://www.facebook.com/61596803073669/posts/122118510513560102/" rel="noopener" aria-label="بوست فيسبوك: الأزهر بيتحرك في الاتجاه الصح. جامعة الأزهر مع وزارة الاتصال">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">دكتور كامبا | Dr. Kamba · 29 ديسمبر</div></div><span class="p-ico plat-fb" title="فيسبوك"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></span></div>
+      <p class="p-text">الأزهر بيتحرك في الاتجاه الصح. جامعة الأزهر مع وزارة الاتصالات وجوجل بيقدموا <b>Google AI Plus مجانًا سنة كاملة</b> لطلبة الجامعات، والتسجيل آخره 31 ديسمبر…</p>
+      <div class="p-media"><img src="posts/azhar.jpg" alt="" loading="lazy"><span class="p-badge">كاروسيل 6 صور</span></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="لينكدإن" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543778760936955904/" rel="noopener" aria-label="بوست لينكدإن: خطوة تستاهل التحية من جامعة الأزهر: Google AI Plus مجانًا سن">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">Dr/mohamed mahmoud · 29 ديسمبر</div></div><span class="p-ico plat-li" title="لينكدإن"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></span></div>
+      <p class="p-text">خطوة تستاهل التحية من جامعة الأزهر: <b>Google AI Plus مجانًا سنة كاملة</b> لطلبة الجامعات المصرية… من زاوية التسويق، دي مؤسسة رسمية بتقرب من جمهورها الشاب.</p>
+      <div class="p-media"><img src="posts/azhar.jpg" alt="" loading="lazy"><span class="p-badge">مستند 6 صفحات</span></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/p/Dhib8F5jp8M/" rel="noopener" aria-label="بوست إنستجرام: Chartered AI Essentials مجانًا — أساسيات الذكاء الاصطناعي بش">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">drkambaofficial · 29 ديسمبر</div></div><span class="p-ico plat-ig" title="إنستجرام"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></span></div>
+      <p class="p-text"><b>Chartered AI Essentials مجانًا</b> — أساسيات الذكاء الاصطناعي بشهادة، فرصة جديدة لشباب مصر. أنا دكتور كامبا وهعرفك سكة أبو بلاش.</p>
+      <div class="p-media"><img src="posts/chartered.jpg" alt="" loading="lazy"><span class="p-badge">كاروسيل 7 صور</span></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/photo/7724754257387228468" rel="noopener" aria-label="بوست تيك توك: Chartered AI Essentials مجانًا على تيك توك — اسحب وشوف التفا">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">@drmohamedewida · 29 ديسمبر</div></div><span class="p-ico plat-tt" title="تيك توك"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></span></div>
+      <p class="p-text"><b>Chartered AI Essentials</b> مجانًا على تيك توك — اسحب وشوف التفاصيل.</p>
+      <div class="p-media tall"><img src="posts/chartered.jpg" alt="" loading="lazy"><span class="p-badge">صور</span></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="X" href="https://x.com/DrKambaOfficial/status/2137938971212537932" rel="noopener" aria-label="بوست X: فرصة مجانية جديدة: Chartered AI Essentials لشباب مصر في الذك">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">@DrKambaOfficial · 29 ديسمبر</div></div><span class="p-ico plat-x" title="X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg></span></div>
+      <p class="p-text">فرصة مجانية جديدة: <b>Chartered AI Essentials</b> لشباب مصر في الذكاء الاصطناعي. #دكتور_كامبا #أبو_بلاش</p>
+      <div class="p-media"><img src="posts/chartered.jpg" alt="" loading="lazy"></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="يوتيوب" href="https://www.youtube.com/shorts/mys15xYoS74" rel="noopener" aria-label="بوست يوتيوب: xQc و128 وكيل ذكاء اصطناعي — مكتب افتراضي كامل بيديره وكلاء ">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">دكتور كامبا @DrKamba · 29 ديسمبر</div></div><span class="p-ico plat-yt" title="يوتيوب"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg></span></div>
+      <p class="p-text"><b>xQc و128 وكيل ذكاء اصطناعي</b> — مكتب افتراضي كامل بيديره وكلاء ذكاء اصطناعي!</p>
+      <div class="p-media tall"><img src="posts/xqc.jpg" alt="" loading="lazy"><span class="p-badge">Shorts</span><div class="p-play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="فيسبوك" href="https://www.facebook.com/reel/1500208098197383" rel="noopener" aria-label="بوست فيسبوك: سفراء الذكاء الاصطناعي NTI — برنامج الاستخدام الآمن والمسؤول">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">دكتور كامبا | Dr. Kamba · 28 ديسمبر</div></div><span class="p-ico plat-fb" title="فيسبوك"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></span></div>
+      <p class="p-text"><b>سفراء الذكاء الاصطناعي NTI</b> — برنامج الاستخدام الآمن والمسؤول، التسجيل لحد 9 يناير.</p>
+      <div class="p-media tall"><img src="posts/nti.jpg" alt="" loading="lazy"><span class="p-badge">ريل</span><div class="p-play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/video/7724104184684989714" rel="noopener" aria-label="بوست تيك توك: خطر بطارية الليثيوم — بطارية واحدة وطفاية فوم والنار مش راضي">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">@drmohamedewida · 28 ديسمبر</div></div><span class="p-ico plat-tt" title="تيك توك"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></span></div>
+      <p class="p-text"><b>خطر بطارية الليثيوم</b> — بطارية واحدة وطفاية فوم والنار مش راضية تقف. تحمي نفسك إزاي؟</p>
+      <div class="p-media tall"><img src="posts/battery.jpg" alt="" loading="lazy"><span class="p-badge">فيديو</span><div class="p-play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/reel/DhfWInBhoOU/" rel="noopener" aria-label="بوست إنستجرام: سفراء الذكاء الاصطناعي — ريل إنستجرام عن برنامج NTI للشباب.">
+      <div class="p-head"><img class="p-ava" src="dr-kamba-mohamed-mahmoud.jpg" alt="" loading="lazy"><div class="p-who"><div class="p-name">دكتور كامبا</div><div class="p-sub">drkambaofficial · 28 ديسمبر</div></div><span class="p-ico plat-ig" title="إنستجرام"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></span></div>
+      <p class="p-text"><b>سفراء الذكاء الاصطناعي</b> — ريل إنستجرام عن برنامج NTI للشباب.</p>
+      <div class="p-media tall"><img src="posts/nti.jpg" alt="" loading="lazy"><span class="p-badge">ريل</span><div class="p-play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="p-foot"><span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>إعجاب</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>تعليق</span><span><svg viewBox="0 0 24 24"><path d="M13 5l7 6-7 6v-4C6 13 4 16 3 19c0-7 3-11 10-11z"/></svg>مشاركة</span><span class="go">افتح البوست ←</span></div>
+    </a>
+    </div>
   </section>
 
   <section class="reveal">
