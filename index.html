@@ -359,6 +359,17 @@
   footer{text-align:center;color:var(--muted);margin-top:44px;font-size:.98rem}
   footer .foot-slogan{color:var(--gold2);font-weight:800;font-size:1.15rem;margin-bottom:6px}
 
+
+  .post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
+  .post{position:relative;overflow:hidden;border-radius:18px;padding:22px;min-height:190px;text-decoration:none;color:#fff;border:1px solid var(--line);background:linear-gradient(150deg,#243354,#121a2d);transition:.2s}
+  .post:hover{transform:translateY(-4px);border-color:var(--gold)}
+  .post .plat{display:inline-block;background:var(--gold);color:#171106;font-weight:900;border-radius:999px;padding:2px 14px;font-size:.85rem}
+  .post .date{float:left;color:var(--muted);font-size:.85rem}
+  .post h3{margin:14px 0 6px;font-size:1.25rem;line-height:1.6}
+  .post p{color:var(--muted);font-size:.95rem}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .filters button{font-family:inherit;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:6px 18px;font-weight:800}
+  .filters button.on{background:var(--gold);color:#171106}
   @media(max-width:560px){
     .hero{padding:44px 16px 34px}
     .hero img{width:210px;height:210px}
@@ -528,13 +539,18 @@
   </section>
 
   <section class="reveal" id="latest">
-    <h2>أحدث المحتوى</h2>
-    <div class="cards">
-      <a class="card" href="https://www.linkedin.com/pulse/مين-هو-دكتور-كامبا-د-محمد-محمود-متخصص-التسويق-وباحث-دكتوراه-mahmoud-pwkye/" rel="noopener"><h3>مقال: مين هو دكتور كامبا؟</h3><p>تعريف كامل بدكتور كامبا وتخصصه في التسويق وشهاداته على لينكدإن.</p><div class="go">اقرأ المقال ←</div></a>
-      <a class="card" href="https://youtube.com/shorts/5l3raazDbF4" rel="noopener"><h3>فيديو: خطر بطارية الليثيوم</h3><p>تحذير مهم عن حرائق بطاريات الليثيوم وإزاي تحمي نفسك، على يوتيوب.</p><div class="go">شوف الفيديو ←</div></a>
-      <a class="card" href="https://www.youtube.com/@DrKamba" rel="me noopener"><h3>قناة يوتيوب</h3><p>كورسات مجانية وأدوات ذكاء اصطناعي وقصص تسويق وتكنولوجيا.</p><div class="go">زور القناة ←</div></a>
-      <a class="card" href="https://www.facebook.com/DrKamba" rel="me noopener"><h3>صفحة فيسبوك</h3><p>فرص مجانية ووظائف وأدوات ذكاء اصطناعي لشباب مصر كل يوم.</p><div class="go">زور الصفحة ←</div></a>
-    </div>
+    <h2>أحدث البوستات على كل السوشيال ميديا</h2>
+    <p>آخر اللي نزل من <b>دكتور كامبا</b> — متخصص تسويق بيوصّل شباب مصر لفرص مجانية وذكاء اصطناعي وأول دخل. دوس على أي بوست يفتح على منصته.</p>
+    <div class="filters" role="group" aria-label="فلترة حسب المنصة"><button class="on" data-f="all">الكل</button><button data-f="فيسبوك">فيسبوك</button><button data-f="إنستجرام">إنستجرام</button><button data-f="تيك توك">تيك توك</button><button data-f="يوتيوب">يوتيوب</button><button data-f="لينكدإن">لينكدإن</button><button data-f="X">X</button></div>
+    <div class="post-grid"><a class="post" data-plat="فيسبوك" href="https://www.facebook.com/61596803073669/posts/122118510513560102/" rel="noopener"><span class="plat">فيسبوك</span><span class="date">29 ديسمبر</span><h3>الأزهر وGoogle AI Plus مجانًا</h3><p>جامعة الأزهر بتقرب من الشباب بأداة ذكاء اصطناعي مجانية سنة كاملة.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="لينكدإن" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543778760936955904/" rel="noopener"><span class="plat">لينكدإن</span><span class="date">29 ديسمبر</span><h3>الأزهر وGoogle AI Plus — من زاوية التسويق</h3><p>مؤسسة رسمية بتكسب ثقة الشباب بلغتهم وأدواتهم.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/p/Dhib8F5jp8M/" rel="noopener"><span class="plat">إنستجرام</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials مجانًا</h3><p>كاروسيل 7 شرايح عن أساسيات الذكاء الاصطناعي بشهادة.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/photo/7724754257387228468" rel="noopener"><span class="plat">تيك توك</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials</h3><p>نفس الفرصة في كاروسيل سريع على تيك توك.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="X" href="https://x.com/DrKambaOfficial/status/2137938971212537932" rel="noopener"><span class="plat">X</span><span class="date">29 ديسمبر</span><h3>Chartered AI Essentials على X</h3><p>فرصة مجانية جديدة لشباب مصر في الذكاء الاصطناعي.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="يوتيوب" href="https://www.youtube.com/shorts/mys15xYoS74" rel="noopener"><span class="plat">يوتيوب</span><span class="date">29 ديسمبر</span><h3>xQc و128 وكيل ذكاء اصطناعي</h3><p>فيديو تعليق على مكتب افتراضي بيديره وكلاء ذكاء اصطناعي.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="فيسبوك" href="https://www.facebook.com/reel/1500208098197383" rel="noopener"><span class="plat">فيسبوك</span><span class="date">28 ديسمبر</span><h3>سفراء الذكاء الاصطناعي NTI</h3><p>برنامج الاستخدام الآمن والمسؤول، التسجيل لحد 9 يناير.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="تيك توك" href="https://www.tiktok.com/@drmohamedewida/video/7724104184684989714" rel="noopener"><span class="plat">تيك توك</span><span class="date">28 ديسمبر</span><h3>خطر بطارية الليثيوم</h3><p>بطارية واحدة وطفاية فوم والنار مش راضية تقف.</p><div class="go">شوف البوست ←</div></a>
+<a class="post" data-plat="إنستجرام" href="https://www.instagram.com/drkambaofficial/reel/DhfWInBhoOU/" rel="noopener"><span class="plat">إنستجرام</span><span class="date">28 ديسمبر</span><h3>سفراء الذكاء الاصطناعي</h3><p>ريل إنستجرام عن برنامج NTI للشباب.</p><div class="go">شوف البوست ←</div></a></div>
   </section>
 
   <section class="reveal">
@@ -721,6 +737,11 @@
     else document.getElementById('copyLink').click();
   });
 
+
+  document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    document.querySelectorAll('.post').forEach(function(c){c.style.display=(b.dataset.f==='all'||c.dataset.plat===b.dataset.f)?'':'none'});
+  })});
 })();
 </script>
 </body>
